@@ -1,1 +1,1 @@
-# Cursos-Control-with-Hand-Gestures
+# Cursor-Control-with-Hand-Gestures
